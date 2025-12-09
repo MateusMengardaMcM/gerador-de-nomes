@@ -1,0 +1,36 @@
+body {
+    background: rgb(49, 49, 50);
+    padding-top: 50px;
+    text-align: center;
+    font-family: sans-serif;
+    color: rgb(200, 207, 61);
+}
+
+h1 {
+    color: rgb(210, 187, 15);
+    text-shadow: 0 0 10px rgb(210, 187, 15);
+    font-size: 32px;
+}
+
+input {
+    padding: 8px;
+    font-size: 25px;
+    border-radius: 8px;
+    border: none;
+    margin-right: 5px;
+}
+
+button {
+    background-color: rgba(184, 166, 35, 0.755);
+    border: none;
+    padding: 8px 15px;
+    font-weight: bold;
+    font-size: 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: rgb(255, 234, 0);
+}
